@@ -35,7 +35,7 @@ Session capture runs in the app's monitoring process. WATTIFY does not use an al
 
 ## Download and install (Android)
 
-Download the **[latest WATTIFY APK release](https://github.com/MJ0786786/Nomad/releases/latest)** and choose `WATTIFY-1.0.0-debug.apk`. This is the installable testing build; the unsigned release APK elsewhere in the repository is not for installation.
+Download the **[latest WATTIFY APK release](https://github.com/MJ0786786/WATTIFY/releases/latest)** and choose `WATTIFY-1.0.0-debug.apk`. This is the installable testing build; the unsigned release APK elsewhere in the repository is not for installation.
 
 1. Open the release link on your Android phone and tap `WATTIFY-1.0.0-debug.apk` to download it.
 2. Open the downloaded APK. If Android asks, allow your browser or file manager to install apps from this source, then tap **Install**. You can turn that permission off again afterward.
