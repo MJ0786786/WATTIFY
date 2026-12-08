@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Wattify" parent="@style/Base.Theme.Wattify">
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

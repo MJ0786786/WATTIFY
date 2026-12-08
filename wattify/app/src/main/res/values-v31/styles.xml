@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Wattify" parent="@style/Base.Theme.Wattify">
+        <item name="android:windowSplashScreenBackground">#F4F5F1</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_wattify_launcher</item>
+        <item name="android:windowBackground">@color/wattify_splash_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

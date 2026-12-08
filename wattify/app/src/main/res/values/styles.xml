@@ -1,0 +1,12 @@
+<resources>
+    <style name="Base.Theme.Wattify" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#C5F36C</item>
+        <item name="android:statusBarColor">#F4F5F1</item>
+        <item name="android:navigationBarColor">#F4F5F1</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">@drawable/wattify_splash_background</item>
+    </style>
+    <style name="Theme.Wattify" parent="@style/Base.Theme.Wattify" />
+</resources>
