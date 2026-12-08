@@ -33,11 +33,17 @@ This is a battery-side estimate, not a measurement of adapter output. Android's 
 
 Session capture runs in the app's monitoring process. WATTIFY does not use an always-on foreground service, so Android may pause monitoring or notifications after the app is backgrounded or its process is stopped. Device behavior varies by manufacturer. No emulator or physical-device runtime test was available for this build; see [QA results](QA-RESULTS.md) for the checks that were completed.
 
-## Downloads
+## Download and install (Android)
 
-- [Debug APK](WATTIFY-debug.apk) — signed with Android's standard debug key; intended for testing.
-- [Unsigned release APK](WATTIFY-release-unsigned.apk) — **not signed for distribution**. Configure your own release keystore and sign it before distributing; see [build and install](BUILD_AND_INSTALL.md).
-- [Android Studio project ZIP](WATTIFY-Android-Studio-Project.zip)
+Download the **[latest WATTIFY APK release](https://github.com/MJ0786786/Nomad/releases/latest)** and choose `WATTIFY-1.0.0-debug.apk`. This is the installable testing build; the unsigned release APK elsewhere in the repository is not for installation.
+
+1. Open the release link on your Android phone and tap `WATTIFY-1.0.0-debug.apk` to download it.
+2. Open the downloaded APK. If Android asks, allow your browser or file manager to install apps from this source, then tap **Install**. You can turn that permission off again afterward.
+3. Open WATTIFY. It shows battery readings supported by your device and saves charging history on the phone. Notifications are optional.
+
+Requires Android 8.0 or newer. This debug build is for testing, not a Play Store release. It was not runtime-tested on a physical device or emulator; available readings and background monitoring can vary by phone.
+
+For the Android Studio project, signing instructions, or build steps, see [build and install](BUILD_AND_INSTALL.md). The [project ZIP](WATTIFY-Android-Studio-Project.zip) is also available.
 
 ## Build and test
 
